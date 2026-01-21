@@ -1,6 +1,8 @@
 # sprocketUniversal
 Theme for iPod Mini
 
+## [Deprecated] `sprocketUniversal` is now [sprocketAR1S](https://github.com/oxGorou/sprocketAR1S)
+
 ## Introduction
 - This is a slightly modified family version of the original [sprocket](https://themes.rockbox.org/index.php?themeid=1820&target=ipodmini2g) and [SprocketModern](https://themes.rockbox.org/index.php?themeid=3549&target=ipodmini2g) by [gogi-goji](https://github.com/gogi-goji/) and [Olsro](https://github.com/Olsro/).
 - sprocketUniversal comes with 2 versions: the first version `sprocketUniversal` and the second version `SprocketUniversalV2`.
